@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Receipt Generator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Receipt Generator</h1>
+
+    <div class="input-group">
+      <input type="text" id="itemName" placeholder="Item Name" autocomplete="off" />
+      <input type="number" id="itemPrice" placeholder="Price" min="0" step="0.01" />
+      <button id="addItemBtn" disabled>Add Item</button>
+    </div>
+
+    <div id="receipt">
+      <h2>Receipt</h2>
+      <ul id="itemsList" title="Click item to remove"></ul>
+      <p id="totalPrice">Total: $0.00</p>
+      <button id="clearBtn" disabled>Clear All</button>
+    </div>
+  </div>
+
+  <script src="index.js"></script>
+</body>
+</html>
